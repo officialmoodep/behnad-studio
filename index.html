@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Behnad Studio</title>
+<meta name="description" content="آرایشگاه Behnad Studio: خدمات و قیمت‌ها، محصولات، آدرس و شمارهٔ تماس.">
+<meta name="claude:search" content="سایت آرایشگاه Behnad Studio با تم مشکی و طلایی. اصلاح مو و بازشدن قطعات ابزار با اسکرول دیده می‌شود؛ قیمت خدمات، محصولات، شمارهٔ تماس و آدرس دارد.">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Playfair+Display:wght@700;900&family=Lalezar&family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<nav dir="ltr"><a class="brand" href="#cut"><img src="images/logo.webp" alt="Behnad Studio" width="44" height="44"><b class="shop" dir="ltr"></b></a>
+<div class="links"><a href="#about">About</a><a href="#services-sec">Services</a><a href="#kit">Gallery</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+<a class="btn small" href="#contact">Call Now →</a></nav>
+
+<header id="home"><img src="images/logo.webp" alt="Behnad Studio" width="640" height="640"><p>Barber • Hair • Style</p><span aria-hidden="true">↓</span></header>
+
+<section id="cut" class="scene"><div class="pin">
+ <div class="stage"><canvas id="face" width="720" height="960" role="img" aria-label="اصلاح موی بلند و ریش تا رسیدن به فید مرتب"></canvas></div>
+ <div class="txt"><h1 class="en" dir="ltr">Real Cuts by Real <em>Professionals</em></h1>
+  <p class="lead">اصلاح مو، فرم ریش و گریم داماد در Behnad Studio.</p>
+  <p id="say">وقت یه تغییره</p>
+  <ol class="steps" id="steps" aria-hidden="true"><li>قیچی</li><li>فید</li><li>ریش</li><li>فرم</li></ol>
+  <p id="hint">آروم اسکرول کن و ببین</p>
+  <div class="acts"><a class="btn" href="#contact">Book Appointment</a><a class="btn ghost" href="#services-sec">قیمت‌ها</a></div></div>
+ <ul class="float" id="float"></ul>
+</div></section>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section id="about"><img src="images/logo.webp" alt="" width="640" height="640"><div><h2 class="en" dir="ltr">Our <em>Story</em></h2><p class="sub">دربارهٔ ما</p><p>در <bdi>Behnad Studio</bdi> از اصلاح مو و فرم ریش تا گریم داماد انجام می‌شه. ابزار قبل از هر مشتری ضدعفونی می‌شه و نوبت‌ها تلفنی داده می‌شه.</p><a class="btn" href="#contact">Book Appointment</a></div></section>
+
+<section id="kit" class="scene"><div class="pin">
+ <h2 id="kitTitle" class="en" dir="ltr">Our Tools</h2><p class="sub">ابزار کار ما</p>
+ <div class="rig"><canvas id="reel" width="640" height="360" role="img" aria-label="ماشین اصلاح، قیچی، تیغ، شونه و فرچه که قطعه‌قطعه باز می‌شوند"></canvas></div>
+ <ul class="labels" id="labels"></ul>
+ <p id="kitText" class="kitText">اسکرول کن تا ابزارها از هم باز بشن.</p>
+</div></section>
+
+<section id="services-sec"><h2 class="en" dir="ltr">Our <em>Services</em></h2><p class="sub">خدمات و قیمت</p><ul class="menu" id="services"></ul><p class="note">برای گرفتن نوبت تماس بگیر.</p></section>
+
+<section id="products"><h2 class="en" dir="ltr">Our <em>Products</em></h2><p class="sub">محصولات</p>
+<div class="grid" id="grid" tabindex="0" aria-label="محصولات، ورق بزنید"></div>
+<div class="nav2"><button type="button" id="prev" aria-label="قبلی">→</button><div class="dots" id="dots"></div><button type="button" id="next" aria-label="بعدی">←</button></div></section>
+
+<section id="contact"><h2 class="en" dir="ltr">Book <em>Appointment</em></h2><p class="sub">گرفتن نوبت</p><p>نوبت‌ها فقط تلفنی داده می‌شه.</p>
+<p class="phone" id="phoneText" dir="ltr"></p>
+<div class="ways"><a class="btn" id="call">تماس بگیر</a><button type="button" class="btn ghost" id="copy">کپی شماره</button><a class="btn ghost" id="ig" target="_blank" rel="noopener">پیج اینستاگرام</a></div></section>
+
+<section id="map"><h2 class="en" dir="ltr">Find <em>Us</em></h2><p class="sub">آدرس مغازه</p><p id="addr"></p><p id="hours" class="note"></p><div class="mapbox" id="mapbox"></div><a class="btn" id="route" target="_blank" rel="noopener">مسیریابی با گوگل مپ</a></section>
+<footer><img src="images/logo.webp" alt="" width="96" height="96"><div class="shop" dir="ltr"></div></footer>
+<div class="dock" id="dock"><a class="btn" id="call2">تماس برای نوبت</a></div>
+<div id="toast" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body></html>
