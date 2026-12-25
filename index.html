@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Behnad Studio</title>
-<meta name="description" content="آرایشگاه Behnad Studio: خدمات و قیمت‌ها، محصولات، آدرس و شمارهٔ تماس.">
-<meta name="claude:search" content="سایت آرایشگاه Behnad Studio با تم مشکی و طلایی. اصلاح مو و بازشدن قطعات ابزار با اسکرول دیده می‌شود؛ قیمت خدمات، محصولات، شمارهٔ تماس و آدرس دارد.">
+<meta name="description" content="آرایشگاه Behnad Studio: خدمات، محصولات، آدرس و شمارهٔ تماس.">
+<meta name="claude:search" content="سایت آرایشگاه Behnad Studio با تم مشکی و طلایی. ویدئوی مدل‌ها پخش می‌شود و قطعات ابزار با اسکرول باز می‌شوند؛ خدمات، محصولات، شمارهٔ تماس و آدرس دارد.">
 <meta name="theme-color" content="#0a0908">
 <link rel="icon" href="images/icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,24 +13,33 @@
 </head>
 <body>
 <div id="bar"></div>
-<nav dir="ltr"><a class="brand" href="#cut"><img src="images/logo.webp" alt="Behnad Studio" width="44" height="44"><b class="shop" dir="ltr"></b></a>
-<div class="links"><a href="#about">About</a><a href="#services-sec">Services</a><a href="#kit">Gallery</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+<nav dir="ltr"><a class="brand" href="#home"><img src="images/logo.webp" alt="Behnad Studio" width="44" height="44"><b class="shop" dir="ltr"></b></a>
+<div class="links"><a href="#models">Models</a><a href="#about">About</a><a href="#services-sec">Services</a><a href="#kit">Gallery</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
 <a class="btn small" href="#contact">Call Now →</a></nav>
 
-<header id="home"><img src="images/logo.webp" alt="Behnad Studio" width="640" height="640"><p>Barber • Hair • Style</p><span aria-hidden="true">↓</span></header>
-
-<section id="cut" class="scene"><div class="pin">
- <div class="stage"><canvas id="face" width="720" height="960" role="img" aria-label="اصلاح موی بلند و ریش تا رسیدن به فید مرتب"></canvas></div>
- <div class="txt"><h1 class="en" dir="ltr">Real Cuts by Real <em>Professionals</em></h1>
-  <p class="lead">اصلاح مو، فرم ریش و گریم داماد در Behnad Studio.</p>
-  <p id="say">وقت یه تغییره</p>
-  <ol class="steps" id="steps" aria-hidden="true"><li>قیچی</li><li>فید</li><li>ریش</li><li>فرم</li></ol>
-  <p id="hint">آروم اسکرول کن و ببین</p>
-  <div class="acts"><a class="btn" href="#contact">Book Appointment</a><a class="btn ghost" href="#services-sec">قیمت‌ها</a></div></div>
- <ul class="float" id="float"></ul>
-</div></section>
+<header id="home">
+ <div class="poles-row">
+  <div class="pole" aria-hidden="true"><i class="ball"></i><i class="cap top"></i><canvas></canvas><i class="cap bot"></i><i class="tip"></i></div>
+  <div class="emblem"><img src="images/logo.webp" alt="Behnad Studio" width="640" height="640"></div>
+  <div class="pole" aria-hidden="true"><i class="ball"></i><i class="cap top"></i><canvas></canvas><i class="cap bot"></i><i class="tip"></i></div>
+ </div>
+ <p class="neon" id="openSign" role="status"></p>
+ <h1 class="en" dir="ltr">Real Cuts by Real <em>Professionals</em></h1>
+ <p class="lead">اصلاح مو، فرم ریش و گریم داماد در Behnad Studio.</p>
+ <div class="acts"><a class="btn" href="#contact">Book Appointment</a><a class="btn ghost" href="#models">دیدن مدل‌ها</a></div>
+</header>
 
 <div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section id="models"><h2 class="en" dir="ltr">Our <em>Models</em></h2><p class="sub">گالری مدل‌ها</p>
+<div class="player"><video id="video" muted loop playsinline controls preload="metadata"></video></div>
+<p class="vname" id="vname"></p>
+<a class="btn" id="want">همین مدل رو می‌خوام</a>
+<div class="gallery" id="gallery"></div>
+<h3 class="bah">قبل و بعد</h3>
+<p class="note">دستت رو روی عکس بکش.</p>
+<div class="ba" id="ba"><img id="baBefore" alt="قبل از اصلاح"><img id="baAfter" class="after" alt="بعد از اصلاح"><span class="tag l">بعد</span><span class="tag r">قبل</span><i class="line" aria-hidden="true"></i><input type="range" id="baRange" min="0" max="100" value="50" aria-label="مقایسهٔ قبل و بعد"></div>
+<p class="note" id="baNote"></p></section>
 
 <section id="about"><img src="images/logo.webp" alt="" width="640" height="640"><div><h2 class="en" dir="ltr">Our <em>Story</em></h2><p class="sub">دربارهٔ ما</p><p>در <bdi>Behnad Studio</bdi> از اصلاح مو و فرم ریش تا گریم داماد انجام می‌شه. ابزار قبل از هر مشتری ضدعفونی می‌شه و نوبت‌ها تلفنی داده می‌شه.</p><a class="btn" href="#contact">Book Appointment</a></div></section>
 
@@ -41,7 +50,7 @@
  <p id="kitText" class="kitText">اسکرول کن تا ابزارها از هم باز بشن.</p>
 </div></section>
 
-<section id="services-sec"><h2 class="en" dir="ltr">Our <em>Services</em></h2><p class="sub">خدمات و قیمت</p><ul class="menu" id="services"></ul><p class="note">برای گرفتن نوبت تماس بگیر.</p></section>
+<section id="services-sec"><h2 class="en" dir="ltr">Our <em>Services</em></h2><p class="sub">خدمات</p><ul class="menu" id="services"></ul><p class="note">برای گرفتن نوبت تماس بگیر.</p></section>
 
 <section id="products"><h2 class="en" dir="ltr">Our <em>Products</em></h2><p class="sub">محصولات</p>
 <div class="grid" id="grid" tabindex="0" aria-label="محصولات، ورق بزنید"></div>
